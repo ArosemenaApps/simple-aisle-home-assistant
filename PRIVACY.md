@@ -27,4 +27,4 @@ This integration runs entirely inside your own Home Assistant. We, the developer
 The Simple Aisle app has its own privacy policy:
 https://arosemenaapps.github.io/SimpleAisle-site/privacy.html
 
-Contact: ArosemenaApps@gmail.com
+Contact: support@arosemenaapps.com

@@ -65,7 +65,7 @@ else. See [PRIVACY.md](PRIVACY.md) and
 [Simple Aisle's privacy policy](https://arosemenaapps.github.io/SimpleAisle-site/privacy.html).
 
 ## Contact
-Questions or problems: ArosemenaApps@gmail.com. This repository doesn't accept pull requests or issues.
+Questions or problems: support@arosemenaapps.com. This repository doesn't accept pull requests or issues.
 
 ## License
 MIT. See [LICENSE](LICENSE).
